@@ -59,6 +59,11 @@ Siku
       We took the advantage of the unscheduled outage to complete work items that we had planned for Monday, December 14th.
       This means that second outage will not be necessary.  
       _Thursday, December 3, 11:15 NST_  
+    * **Update 2**:  There cooling problems were likely caused by a coolant leak.  We expect it to take several days to find and fix it.  Therefore the Siku outage will continue over the weekend. 
+      We expect to have a better idea on the timeline of the outage by the end of Monday, Dec. 7.  The login- and data-transfer-nodes are now available, so that users can access their data.
+      We took the opportunity of Siku's unscheduled outage, to perform the work-items that were planned to be completed on December 14th. Therefore that second Siku outage will no longer be needed. 
+      The December 14th outage at Argo will go ahead as planned.  
+      _Thursday, December 3, 17:00 NST_  
 
 *   In the early hours of **Wednesday, November 4th** (between 0:01 and 2:00 am / 03h31 to 05h30 UTC), there was a short (~15 minutes) outage of the external network 
     connection affecting  both **Siku** and **Argo**, during which SSH-connections and file-transfers where dropped. Running jobs were _not_ affected by this, 
