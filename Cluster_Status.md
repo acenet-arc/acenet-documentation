@@ -17,7 +17,7 @@ Clusters
 | Cluster | Status | Planned Outage | Notes |
 | -------- | -------- | -------- | -------- |
 | [Argo](Argo "Argo") | <span style="color:green">**Online**</span> | [Dec. 14, 2026](Cluster_Status#Outage_schedule "Cluster Status") | [maintenance](Cluster_Status#argo "Argo") |
-| [Siku](Siku "Siku") | <span style="color:green">**Online**</span> | [Dec. 14, 2026](Cluster_Status#Outage_schedule "Cluster Status") | [maintenance](Cluster_Status#siku "Siku") |
+| [Siku](Siku "Siku") | <span style="color:red">**Offline**</span> | [Dec. 14, 2026](Cluster_Status#Outage_schedule "Cluster Status") | [maintenance](Cluster_Status#siku "Siku") | Emergency shutdown
 
 For national clusters (Arbutus, Fir, Narval, Nibi, Rorqual, Trillium) see [status.alliancecan.ca](https://status.alliancecan.ca/)
 
@@ -52,6 +52,11 @@ Siku
 ----
 
 #### 2026
+
+*   The **Siku** data center has problems with the air conditioning (A/C) causing it to overheat. As a result we had to 
+    cancel all running jobs and shutdown all compute nodes to prevent damage to the hardware.  We post updates once we
+    have more information.  
+    _Thursday, December 3, 01:00 NST_  
 
 *   In the early hours of **Wednesday, November 4th** (between 0:01 and 2:00 am / 03h31 to 05h30 UTC), there was a short (~15 minutes) outage of the external network 
     connection affecting  both **Siku** and **Argo**, during which SSH-connections and file-transfers where dropped. Running jobs were _not_ affected by this, 
