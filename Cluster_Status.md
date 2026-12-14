@@ -16,7 +16,7 @@ Clusters
 
 | Cluster | Status | Planned Outage | Notes |
 | -------- | -------- | -------- | -------- |
-| [Argo](Argo "Argo") | <span style="color:green">**Online**</span> | [Dec. 14, 2026](Cluster_Status#Outage_schedule "Cluster Status") | [maintenance](Cluster_Status#argo "Argo") |
+| [Argo](Argo "Argo") | <span style="color:red">**Offline**</span> | [Dec. 14, 2026](Cluster_Status#Outage_schedule "Cluster Status") | [maintenance](Cluster_Status#argo "Argo") |
 | [Siku](Siku "Siku") | <span style="color:red">**Offline**</span> | [-](Cluster_Status#Outage_schedule "Cluster Status") | [Emergency shutdown (cooling)](Cluster_Status#siku "Siku") |
 
 For national clusters (Arbutus, Fir, Narval, Nibi, Rorqual, Trillium) see [status.alliancecan.ca](https://status.alliancecan.ca/)
@@ -125,6 +125,9 @@ Argo
 ----
 
 #### 2026
+
+*   Since 7:00 am NST (10h30 UTC) **Argo** is offline for scheduled maintenance of backend infrastructure. We expect Argo to resume normal operations later today and will provide further updates here.  
+    _Monday, December 14, 11:00 NST_  
 
 *   In the early hours of **Wednesday, November 4th** (between 0:01 and 2:00 am / 03h31 to 05h30 UTC), there was a short (~15 minutes) outage of the external network 
     connection affecting  both **Siku** and **Argo**, during which SSH-connections and file-transfers where dropped. Running jobs were _not_ affected by this, 
