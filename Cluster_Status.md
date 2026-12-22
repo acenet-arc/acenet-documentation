@@ -69,6 +69,8 @@ Siku
     _Wednesday, December 8, 14:15 NST_  
   * **Update 5**:  We are still waiting for a schedule from the technicians on when the repairs are going to be carried out.  Repairing the A/C and confirming that it holds pressure will likely be a multi-day process.  
     _Monday, December 14, 17:00 NST_  
+  * **Update 6**:  A second broken air-conditioning unit in the data centre is delaying Siku's return to service. We have been asked to leave Siku's compute-nodes powered-down to prevent issues in the event of additional cooling over the holidays.  
+    _Tuesday, December 22, 14:30 NST_  
 
 * In the early hours of **Wednesday, November 4th** (between 0:01 and 2:00 am / 03h31 to 05h30 UTC), there was a short (~15 minutes) outage of the external network 
   connection affecting  both **Siku** and **Argo**, during which SSH-connections and file-transfers where dropped. Running jobs were _not_ affected by this, 
